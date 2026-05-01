@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>KeyBind — Keyboard Event Tester</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <h1 class="title">⌨️ Key<span class="accent">Bind</span></h1>
+    <p class="subtitle">Press any key to see its properties</p>
+    <div class="key-display" id="key-display">
+        <div class="key-main" id="key-main">Press a key</div>
+    </div>
+    <div class="modifiers" id="modifiers">
+        <span class="mod" id="mod-ctrl">Ctrl</span>
+        <span class="mod" id="mod-shift">Shift</span>
+        <span class="mod" id="mod-alt">Alt</span>
+        <span class="mod" id="mod-meta">Meta</span>
+    </div>
+    <div class="info-grid" id="info-grid">
+        <div class="info-item"><div class="info-label">event.key</div><div class="info-value" id="info-key">—</div></div>
+        <div class="info-item"><div class="info-label">event.code</div><div class="info-value" id="info-code">—</div></div>
+        <div class="info-item"><div class="info-label">event.keyCode</div><div class="info-value" id="info-keycode">—</div></div>
+        <div class="info-item"><div class="info-label">event.which</div><div class="info-value" id="info-which">—</div></div>
+        <div class="info-item"><div class="info-label">event.location</div><div class="info-value" id="info-location">—</div></div>
+        <div class="info-item"><div class="info-label">event.repeat</div><div class="info-value" id="info-repeat">—</div></div>
+    </div>
+    <div class="js-code"><h3>JavaScript Event Listener</h3>
+        <pre class="code" id="js-code">document.addEventListener('keydown', (e) => {
+  console.log(e.key, e.code);
+});</pre></div>
+    <div class="history"><h3>📜 Key History</h3><div id="history"></div></div>
+</div>
+<script src="app.js"></script>
+</body></html>
